@@ -12,7 +12,7 @@
 | Date | Status | Author | Reviewer | Change | Commit |
 | --- | --- | --- | --- | --- | --- |
 | 2026-10-18 | Deprecated | Jens Tirsvad Nielsen | S01 | Initial version | [227594b] |
-| 2026-11-16 | Accepted | Jens Tirsvad Nielsen | S01 (AI as stand-in) | Added the baseline gateway (MIL-004) with its schedule row, scope coverage, dependency, risk and Gantt entries; named the Stories of the other gateways; added the scope row for the settings; named who decides a No-Go; noted which Open Issues are superseded (workflows moved to the shared git-workflows of the git host); set the domain to education; reviewed in autonomous mode, not independent | pending |
+| 2026-11-16 | Accepted | Jens Tirsvad Nielsen | S01 (AI as stand-in) | Added the baseline gateway (MIL-004) with its schedule row, scope coverage, dependency, risk and Gantt entries; named the Stories of the other gateways; added the scope row for the settings; named who decides a No-Go; noted which Open Issues are superseded (workflows moved to the shared git-workflows of the git host); set the domain to education; reviewed in autonomous mode, not independent | [10c8d5e] |
 
 ---
 
@@ -96,3 +96,4 @@ A No-Go moves every later date by the time of the rework, and S01 decides the ne
 [MIL-003]: ./milestones/mil-003-documentation.md
 [227594b]: https://git.tirsystem.com/Tirsvad-Udemy-100-days-of-code/036-stocknews/commit/227594bb0fb1d03545a66ddb64df77c61fa92fa8
 [MIL-004]: ./milestones/mil-004-framework-baseline.md
+[10c8d5e]: https://git.tirsystem.com/Tirsvad-Udemy-100-days-of-code/036-stocknews/commit/10c8d5e95a6f5f8e623869f08793aeaba7565da1

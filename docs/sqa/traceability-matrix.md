@@ -11,7 +11,7 @@
 | --- | --- | --- | --- | --- | --- |
 | 2026-10-18 | Proposed | Jens Tirsvad Nielsen | S01 | Added ADR-0001 | [9761db7] |
 | 2026-10-18 | Proposed | Jens Tirsvad Nielsen | S01 | Added UCD-001, US-001, UC-001, SSD-001 | [961271c] |
-| 2026-11-16 | Accepted | Jens Tirsvad Nielsen | S01 (AI as stand-in) | Added MIL-004, the review records RC-016 to RC-019 and the wiki; set the reviewed rows of BC-001 and PP-001 and the domain of the changed rows to education; replaced the stale coverage note (autonomous, not independent) | pending |
+| 2026-11-16 | Accepted | Jens Tirsvad Nielsen | S01 (AI as stand-in) | Added MIL-004, the review records RC-016 to RC-019 and the wiki; set the reviewed rows of BC-001 and PP-001 and the domain of the changed rows to education; replaced the stale coverage note (autonomous, not independent) | [10c8d5e] |
 
 ---
 
@@ -63,3 +63,4 @@ updated whenever an artifact instance is created or reviewed.
 [9761db7]: https://git.tirsystem.com/Tirsvad-Udemy-100-days-of-code/036-stocknews/commit/9761db70f569899eecfe65a298a13184362ff19e
 [961271c]: https://git.tirsystem.com/Tirsvad-Udemy-100-days-of-code/036-stocknews/commit/961271c056023d6de01cbe074263ab4ce7a6dd68
 [MIL-004]: ../milestones/mil-004-framework-baseline.md
+[10c8d5e]: https://git.tirsystem.com/Tirsvad-Udemy-100-days-of-code/036-stocknews/commit/10c8d5e95a6f5f8e623869f08793aeaba7565da1
