@@ -1,6 +1,6 @@
-# Installation
-
 **English** · [Dansk](Installation-da) · [Bahasa Melayu](Installation-ms)
+
+# Installation
 
 ## Requirements
 

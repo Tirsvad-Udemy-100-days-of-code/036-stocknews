@@ -1,8 +1,10 @@
-# Stock News
-
 [English](Home) · **Dansk** · [Bahasa Melayu](Home-ms)
 
+# Stock News
+
 Et lille Python-program til dag 36 i Udemys "100 Days of Code". Det sammenligner de to seneste lukkekurser for én aktie, og når kursen har ændret sig med 5 procent eller mere, sender det de tre nyeste nyhedsartikler om selskabet med `pywhatkit`.
+
+Det er kun en læringsøvelse: beskederne er ikke finansiel rådgivning og må ikke bruges til handelsbeslutninger.
 
 | Side | Læs når du vil |
 | --- | --- |

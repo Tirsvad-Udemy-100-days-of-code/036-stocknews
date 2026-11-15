@@ -1,6 +1,6 @@
-# Pemasangan
-
 [English](Installation) · [Dansk](Installation-da) · **Bahasa Melayu**
+
+# Pemasangan
 
 ## Keperluan
 

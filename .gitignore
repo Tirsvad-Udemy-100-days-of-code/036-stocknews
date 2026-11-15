@@ -36,3 +36,6 @@ Thumbs.db
 
 # pywhatkit writes a log into the working directory
 PyWhatKit_DB.txt
+
+# AI prompt logs stay local (the repository is public)
+/docs/ai-prompts/
