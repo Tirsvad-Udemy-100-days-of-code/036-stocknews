@@ -1,6 +1,6 @@
-# Installation
-
 [English](Installation) · **Dansk** · [Bahasa Melayu](Installation-ms)
+
+# Installation
 
 ## Krav
 

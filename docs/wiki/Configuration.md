@@ -1,6 +1,6 @@
-# Configuration
-
 **English** · [Dansk](Configuration-da) · [Bahasa Melayu](Configuration-ms)
+
+# Configuration
 
 ## Constants
 
