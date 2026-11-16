@@ -84,4 +84,5 @@ Go-with-conditions — criterion 22 of QC-WF-001 fails; the workflows stay unver
 ---
 
 [MIL-001]: ../../milestones/mil-001-foundation.md
+[QC-YML-001]: ../../../framework/qc/code/qc-yaml.md
 [6433a4e]: https://git.tirsystem.com/Tirsvad-Udemy-100-days-of-code/036-stocknews/commit/6433a4e30aa658605ba1f4bed186ae1876ea0176

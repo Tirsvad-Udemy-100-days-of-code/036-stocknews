@@ -1,8 +1,10 @@
-# Stock News
-
 [English](Home) · [Dansk](Home-da) · **Bahasa Melayu**
 
+# Stock News
+
 Program Python kecil untuk hari ke-36 kursus "100 Days of Code" di Udemy. Ia membandingkan dua harga penutup terkini bagi satu saham dan, apabila harga berubah sebanyak 5 peratus atau lebih, menghantar tiga artikel berita terkini tentang syarikat itu dengan `pywhatkit`.
+
+Ini hanya latihan pembelajaran: mesej itu bukan nasihat kewangan dan tidak boleh digunakan untuk keputusan perdagangan.
 
 | Halaman | Baca apabila anda mahu |
 | --- | --- |

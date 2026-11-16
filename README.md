@@ -15,7 +15,7 @@ A small Python program that watches one stock and, when its closing price moved 
 
 ## 🧭 Overview
 
-The program compares yesterday's closing price with the day before from [Alpha Vantage](https://www.alphavantage.co/), and, when the change reaches the threshold in `constants.py`, fetches the three latest articles from [NewsAPI](https://newsapi.org/) and sends them with `pywhatkit` (not Twilio).
+The program compares yesterday's closing price with the day before from [Alpha Vantage](https://www.alphavantage.co/), and, when the change reaches the threshold in `constants.py`, fetches the three latest articles from [NewsAPI](https://newsapi.org/) and sends them with `pywhatkit` (not Twilio). It is a learning exercise only: the messages are not financial advice and must not be used for trading decisions.
 
 | Folder | What it holds |
 | --- | --- |
@@ -23,6 +23,9 @@ The program compares yesterday's closing price with the day before from [Alpha V
 | `tests/` | The `pytest` tests (`unit`, `integration`, `e2e`); they use fakes and never call a real service |
 | `docs/` | Business case, plan, milestones, reviews and the wiki |
 | `Doxyfile` | Configuration for the Doxygen documentation of the source |
+| `framework/` | The SQA and QC framework, a git submodule that the project documents follow |
+| `.editorconfig` | The editor settings of the framework baseline |
+| `.env.example` | Placeholders for the git host tokens that the framework scripts read; the program never reads it (it reads `.env` or `config.env`, see Setup) |
 
 ## 📋 Requirements
 
@@ -92,7 +95,7 @@ The wiki has the same guide in [English][wiki-en], [Dansk][wiki-da] and [Bahasa 
 
 ## 📄 License
 
-[GNU Affero General Public License v3](./LICENSE).
+The project is licensed under the GNU Affero General Public License v3.0 only (AGPL-3.0-only); see the [LICENSE](./LICENSE) file.
 
 ## 🔗 Links
 
@@ -106,15 +109,12 @@ The documents a newcomer needs, in reading order.
 
 | Document | What it tells you |
 | --- | --- |
-| [AGENTS.md][agents] | The rules AI agents follow in this repository |
 | [Business Case][BC-001] | Why the project exists, its scope and success criteria |
 | [Stakeholder Analysis][SA-001] | Who is involved; the stakeholder IDs used for owners and reviewers |
 | [Project Plan][PP-001] | The gateways and their schedule |
 | [Milestones][milestones] | One document per gateway: Go/No-Go criteria and tasks |
 | [Artifact registry][registry] | Where each artifact type lives, the next version, the PO language and domain |
 | [Traceability matrix][TM-001] | How the artifacts link and when each was last reviewed |
-| [Framework README][framework-readme] | The framework this project uses |
-| [Framework changelog][framework-changelog] | What changed in each framework release |
 
 ---
 
@@ -124,12 +124,9 @@ The documents a newcomer needs, in reading order.
 [wiki-en]: https://git.tirsystem.com/Tirsvad-Udemy-100-days-of-code/036-stocknews/wiki/Home
 [wiki-da]: https://git.tirsystem.com/Tirsvad-Udemy-100-days-of-code/036-stocknews/wiki/Home-da
 [wiki-ms]: https://git.tirsystem.com/Tirsvad-Udemy-100-days-of-code/036-stocknews/wiki/Home-ms
-[agents]: ./AGENTS.md
 [BC-001]: ./docs/business-case.md
 [SA-001]: ./docs/stakeholder-analysis.md
 [PP-001]: ./docs/project-plan.md
 [milestones]: ./docs/milestones/
 [registry]: ./docs/artifact-registry.md
 [TM-001]: ./docs/sqa/traceability-matrix.md
-[framework-readme]: ./framework/README.md
-[framework-changelog]: ./framework/CHANGELOG.md
