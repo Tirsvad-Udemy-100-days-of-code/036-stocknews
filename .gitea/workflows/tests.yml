@@ -1,13 +1,10 @@
-# Tests and code metrics.
+# Tests.
 #
-# Purpose:  run pytest with coverage on Python 3.13, then let the shared
-#           code-metrics workflow of TirSystem/git-workflows (v2) publish the
-#           badges to the badges branch.
-# Triggers: pull_request (tests only), push to main (tests and metrics), manual.
+# Purpose:  run pytest with coverage on Python 3.13.
+# Triggers: pull_request, push to main, manual.
 # Inputs:   none.
 # Secrets:  none; the API keys are never needed because tests use fakes.
-# Changes outside the repository: the metrics job commits SVG badges to the
-#           branch "badges" of this repository (push to main only).
+# Changes outside the repository: none.
 # Milestone: MIL-001 Foundation.
 name: Tests
 
@@ -44,20 +41,3 @@ jobs:
       - name: Run the tests with coverage
         run: python -m pytest --cov-report=xml
 
-      - name: Upload the coverage report
-        uses: actions/upload-artifact@v3.2.1
-        with:
-          name: coverage
-          path: coverage.xml
-
-  metrics:
-    name: Code metrics badges
-    if: github.event_name == 'push'
-    needs: tests
-    permissions:
-      contents: write
-    uses: TirSystem/git-workflows/.gitea/workflows/code-metrics.yml@v2
-    with:
-      coverage-artifact: coverage
-      coverage-report: coverage.xml
-      exclude: framework
