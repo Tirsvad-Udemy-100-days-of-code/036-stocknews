@@ -20,7 +20,8 @@ concurrency:
 
 jobs:
   tests:
-    name: Run pytest
+    # One word: the runner passes the job name to aardvark-dns, which splits it at a space.
+    name: pytest
     permissions:
       contents: read
     runs-on: ubuntu-latest
